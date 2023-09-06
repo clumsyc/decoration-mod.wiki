@@ -1,0 +1,1 @@
+You can download the mod at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furniture-expanded)
