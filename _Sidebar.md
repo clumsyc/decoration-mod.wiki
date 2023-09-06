@@ -1,3 +1,3 @@
 **Wiki**
 
-* [Home] (https://github.com/clumsyc/decoration-mod/wiki)
+* [Home](https://github.com/clumsyc/decoration-mod/wiki)
