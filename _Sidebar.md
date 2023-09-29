@@ -1,6 +1,7 @@
 **Wiki**
 
 - [Home](https://github.com/clumsyc/decoration-mod/wiki)
+- [Changelog](https://github.com/clumsyc/decoration-mod/wiki/Changelog)
 
 ## Blocks
 #### Bathroom
