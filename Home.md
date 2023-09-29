@@ -1,5 +1,6 @@
 You can download the mod at [CurseForge](https://www.curseforge.com/minecraft/mc-mods/furniture-expanded) or [Modrinth](https://modrinth.com/mod/furniture-expanded)
 
+[Changelog](https://github.com/clumsyc/decoration-mod/wiki/Changelog)
 
 ## Blocks
 #### Bathroom
