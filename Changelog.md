@@ -1,3 +1,17 @@
+# 1.2 (1.21.1 only)
+- Cardbox renamed to Cardboard Box [EN]
+- Cardboard box and Basket no longer accept items that utilize vanilla's container components in their inventories.
+
+# 1.2
+_Available on 1.20.1 for Forge and Fabric and 1.21.1 for Neoforge and Fabric._
+- Architectury API is now required
+- Added a Modern Bed
+- Added an Alarm Clock
+- Added a Bedside Table
+- Added a Nightstand
+- Fixed Shower Head sound not unloading properly when out of the sound radius
+- Optimized and fixed some models and code
+
 # 1.1
 _Available on 1.19.2, 1.19.4 and 1.20.1. Forge and Fabric._
 - Baskets now function like bags (right click one to open)
