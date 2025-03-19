@@ -15,6 +15,13 @@
 - [Towel Bar](https://github.com/clumsyc/decoration-mod/wiki/Towel-Bar)
 - [Mirror](https://github.com/clumsyc/decoration-mod/wiki/Mirror)
 
+#### Bedroom
+- [Modern Bed](https://github.com/clumsyc/decoration-mod/wiki/Modern-Bed)
+- [Bedsheets](https://github.com/clumsyc/decoration-mod/wiki/Bedsheets)
+- [Alarm Clock](https://github.com/clumsyc/decoration-mod/wiki/Alarm-Clock)
+- [Nightstand](https://github.com/clumsyc/decoration-mod/wiki/Nightstand)
+- [Bedside Table](https://github.com/clumsyc/decoration-mod/wiki/Bedside-Table)
+
 #### Office
 - [File Cabinet](https://github.com/clumsyc/decoration-mod/wiki/File-Cabinet)
 
